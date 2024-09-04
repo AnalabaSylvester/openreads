@@ -98,7 +98,6 @@ lint/tmp/
 # Edit at https://www.toptal.com/developers/gitignore?templates=visualstudiocode
 
 ### VisualStudioCode ###
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -117,3 +116,5 @@ lint/tmp/
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode
+config.bat
+node_modules
